@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.1"
+  version: "0.1.2"
 
 package:
   name: jupyverse-jupyterlab
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/j/jupyverse-jupyterlab/jupyverse_jupyterlab-${{ version }}.tar.gz
-    sha256: f53bd50289bdb984b712e6d0692626f57da0cf10f554a6e620e6d37b52ab0907
+    sha256: 4ba093b6b982e6ac07445759bae05b77cb16723be6be9753ba55cb89e6455f19
 
 build:
   noarch: python
